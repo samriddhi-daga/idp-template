@@ -5,7 +5,7 @@ identifier: R_kgDOJVuBmg
 name: 47-hack-ui
 owner: group:account/CHG
 spec:
-  lifecycle: unknown
+  lifecycle: random
 metadata:
   integration:
     account:
