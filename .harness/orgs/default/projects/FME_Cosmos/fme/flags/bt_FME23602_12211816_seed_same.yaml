@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: "bt_FME23602_12211816_seed"
+  description: "gitx seed bt_FME23602_12211816_seed"
+  trafficType: "user"
+  rolloutStatus: "Pre-Production"
+  tags: []
+  owners: []
