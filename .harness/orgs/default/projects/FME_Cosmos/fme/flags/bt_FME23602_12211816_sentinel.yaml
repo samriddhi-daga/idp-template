@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: "bt_FME23602_12211816_sentinel"
+  description: "sentinel_FME23602"
+  trafficType: "user"
+  rolloutStatus: "Pre-Production"
+  tags: []
+  owners: []
