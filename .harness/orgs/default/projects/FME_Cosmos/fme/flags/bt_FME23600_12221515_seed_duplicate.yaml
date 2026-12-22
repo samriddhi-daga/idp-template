@@ -1,0 +1,8 @@
+fmeResource:
+  entityType: FEATURE_FLAG
+  name: "bt_FME23600_12221515_seed"
+  description: "dup_5_seed"
+  trafficType: "user"
+  rolloutStatus: "Pre-Production"
+  tags: []
+  owners: []
